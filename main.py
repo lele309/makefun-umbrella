@@ -4,4 +4,4 @@ TEXT = "I survived a hundred drizzles, but that gust introduced me to a lamppost
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
